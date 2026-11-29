@@ -3,175 +3,128 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bauti — Páginas web</title>
-    <link rel="stylesheet" href="/style/style.css" />
+    <title>Bauti — Páginas web a medida</title>
+    <meta name="description" content="Diseño y desarrollo sitios web simples, rápidos y hechos a medida. Buenos Aires, Argentina." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&family=Space+Grotesk:wght@400;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style/style.css" />
   </head>
   <body>
-    <div id="gridlines"></div>
-    <div id="glow"></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="s1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M28 38q4-7 8 0M64 38q4-7 8 0"/><path d="M26 58q24 26 48 0"/></symbol>
+        <symbol id="s2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38" stroke-dasharray="2 5"/><path d="M30 30v14M23 37h14M70 30v14M63 37h14"/><path d="M28 60q22 22 44 0"/></symbol>
+        <symbol id="s3" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="currentColor"/><g style="stroke:var(--orange)"><path d="M28 38q4-7 8 0M64 38q4-7 8 0"/><path d="M26 58q24 26 48 0"/></g></symbol>
+        <symbol id="s4" viewBox="0 0 100 100"><circle cx="50" cy="42" r="38"/><path d="M30 32q4-7 8 0M62 32q4-7 8 0"/><path d="M28 50q22 20 44 0"/><path d="M24 78q0 14 6 14t6-14M58 82q0 12 6 12t6-12" fill="currentColor"/></symbol>
+        <symbol id="s5" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M28 38q4-7 8 0M64 38q4-7 8 0"/><path d="M26 58q24 22 48 0"/><path d="M42 68v10a8 8 0 0 0 16 0V68" style="fill:var(--pink)"/></symbol>
+      </defs>
+    </svg>
 
-    <!-- HERO -->
-    <section id="hero">
-      <div class="kicker">/inicio — bauti, ba (arg)</div>
-      <h1 class="pitch">
-        ¿Necesitás una<br />página web <span class="thin">que funcione</span>?
-      </h1>
-      <p class="hero-sub">
-        Diseño y desarrollo sitios web simples, rápidos y hechos a medida, sin
-        plantillas genéricas.
-      </p>
-      <div class="scroll-hint"><span>↓</span> ver trabajos</div>
-    </section>
+    <header class="tabs">
+      <a class="logo" href="#top">bauti</a>
+      <nav aria-label="Secciones">
+        <a class="t1" href="#trabajos">Trabajos</a>
+        <a class="t2" href="#proceso">Proceso</a>
+        <a class="t3" href="#sobre">Sobre mí</a>
+        <a class="t4" href="#contacto">Contacto</a>
+      </nav>
+    </header>
 
-    <!-- TRABAJO -->
-    <section id="trabajo">
-      <div class="eyebrow">/trabajos — lo que ya hice</div>
-
-      <div class="work-item reveal">
-        <a
-          class="work-frame"
-          href="https://sancristobalflete.com.ar/"
-          target="_blank"
-          rel="noopener"
-          data-url="sancristobalflete.com.ar"
-        >
-          <div class="frame-label">Fletes</div>
-        </a>
-        <div>
-          <div class="work-num">01</div>
-          <div class="work-title">San Cristóbal Fletes &amp; Mudanzas</div>
-          <p class="work-desc">
-            Landing page para una empresa de fletes de Buenos Aires. Logo
-            propio, mapa de cobertura interactivo y optimización SEO completa.
-          </p>
-          <div class="work-tags">
-            <span>Leaflet.js</span><span>SEO</span><span>Cloudflare</span
-            ><span>GitHub Pages</span>
-          </div>
-        </div>
+    <main class="grid" id="top">
+      <div class="c name">
+        <h1>Bauti<span class="sr">, páginas web a medida</span></h1>
+        <span class="scr" aria-hidden="true">webs</span>
       </div>
 
-      <div class="work-item reveal">
-        <a
-          class="work-frame"
-          href="https://mmcontadores.com.ar/"
-          target="_blank"
-          rel="noopener"
-          data-url="mmcontadores.com.ar"
-        >
-          <div class="frame-label">Contadores</div>
-        </a>
-        <div>
-          <div class="work-num">02</div>
-          <div class="work-title">mmcontadores</div>
-          <p class="work-desc">
-            Sitio web para un estudio contable. Disponible como proyecto en mi
-            GitHub.
-          </p>
-          <div class="work-tags">
-            <span>HTML</span><span>CSS</span><span>JS</span>
-          </div>
-        </div>
+      <div class="c hola">
+        <span class="hello">Hola</span>
+        <p>Soy Juan Bautista, de Buenos Aires.</p>
       </div>
 
-      <div class="work-item reveal">
-        <a
-          class="work-frame"
-          href="https://nataliayjoel.com.ar/"
-          target="_blank"
-          rel="noopener"
-          data-url="nataliayjoel.com.ar"
-        >
-          <div class="frame-label">Regalos</div>
-        </a>
-        <div>
-          <div class="work-num">03</div>
-          <div class="work-title">Mesa de regalos — Natalia &amp; Joel</div>
-          <p class="work-desc">
-            Sitio de regalos de casamiento construido desde cero, con backend
-            propio y flujo de transferencia bancaria. Estética rústica.
-          </p>
-          <div class="work-tags">
-            <span>Supabase</span><span>Backend propio</span>
-          </div>
-        </div>
+      <div class="c spin" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <path id="ring" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0" fill="none"/>
+          <text><textPath href="#ring" textLength="440">SCROLL PARA SEGUIR · SCROLL PARA SEGUIR · </textPath></text>
+        </svg>
       </div>
-    </section>
 
-    <!-- PROCESO -->
-    <section id="proceso">
-      <div class="proc-item reveal">
-        <div class="proc-tag">Rápido</div>
-        <h3>Tiempos cortos</h3>
-        <p>
-          Al trabajar de forma individual, las decisiones se toman con rapidez y
-          el desarrollo avanza sin demoras innecesarias.
-        </p>
+      <div class="c pitch">
+        <p class="q">¿Necesitás una página web que funcione?</p>
+        <p>Diseño y desarrollo sitios web simples, rápidos y hechos a medida. Sin plantillas genéricas.</p>
+        <a class="btn" href="https://wa.me/5491132717042" target="_blank" rel="noopener">Escribime por WhatsApp</a>
       </div>
-      <div class="proc-item reveal">
-        <div class="proc-tag">A medida</div>
-        <h3>Diseño específico</h3>
-        <p>
-          Cada sitio se diseña para el negocio en particular, sin reutilizar
-          plantillas genéricas.
-        </p>
-      </div>
-      <div class="proc-item reveal">
-        <div class="proc-tag">Directo</div>
-        <h3>Comunicación personal</h3>
-        <p>
-          El contacto es directo, sin intermediarios, durante todo el proceso.
-        </p>
-      </div>
-    </section>
 
-    <!-- SOBRE MI -->
-    <section id="sobre">
-      <div class="photo-slot reveal">
-        <img src="/img/imagen.jpeg" alt="Bauti" />
+      <div class="c smiles" aria-hidden="true">
+        <svg class="sm"><use href="#s1"/></svg>
+        <svg class="sm"><use href="#s2"/></svg>
+        <svg class="sm"><use href="#s3"/></svg>
+        <svg class="sm"><use href="#s4"/></svg>
+        <svg class="sm"><use href="#s5"/></svg>
       </div>
-      <div class="about-text reveal">
-        <div class="eyebrow">/sobre-mí</div>
-        <p>
-          Soy <b>Juan Bautista</b>, estudiante en Buenos Aires y desarrollador
-          autodidacta. Aprendí HTML, CSS y JavaScript de forma independiente,
-          actualmente estoy avanzando en Python y curso en paralelo en
-          <b>TUMO</b>.
-        </p>
-        <p>
-          Todavía no cuento con años de trayectoria formal, pero sí con sitios
-          web reales, en funcionamiento, desarrollados para clientes concretos.
-        </p>
-        <div class="tag-cloud">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span
-          ><span>Python</span><span>SEO</span><span>Supabase</span
-          ><span>Git / GitHub</span>
-        </div>
+
+      <h2 class="c h" id="trabajos">Trabajos</h2>
+
+      <a class="c work w1" href="https://sancristobalflete.com.ar/" target="_blank" rel="noopener">
+        <h3>San Cristóbal Fletes &amp; Mudanzas</h3>
+        <p>Landing page para una empresa de fletes de Buenos Aires. Logo propio, mapa de cobertura interactivo y SEO completo.</p>
+        <ul class="tags"><li>Leaflet.js</li><li>SEO</li><li>Cloudflare</li><li>GitHub Pages</li></ul>
+        <span class="go">Abrir sitio</span>
+      </a>
+      <a class="c work w2" href="https://mmcontadores.com.ar/" target="_blank" rel="noopener">
+        <h3>mmcontadores</h3>
+        <p>Sitio web para un estudio contable. El código está en mi GitHub.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+        <span class="go">Abrir sitio</span>
+      </a>
+      <a class="c work w3" href="https://nataliayjoel.com.ar/" target="_blank" rel="noopener">
+        <h3>Mesa de regalos de Natalia &amp; Joel</h3>
+        <p>Sitio de regalos de casamiento hecho desde cero, con backend propio y transferencia bancaria. Estética rústica.</p>
+        <ul class="tags"><li>Supabase</li><li>Backend propio</li></ul>
+        <span class="go">Abrir sitio</span>
+      </a>
+
+      <h2 class="c h" id="proceso">Cómo trabajo</h2>
+
+      <article class="c step s1">
+        <h3>Rápido</h3>
+        <p>Trabajo solo, así que decido rápido y no hay demoras de más.</p>
+      </article>
+      <article class="c step s2">
+        <h3>A medida</h3>
+        <p>Cada sitio se diseña para tu negocio. No reutilizo plantillas.</p>
+      </article>
+      <article class="c step s3">
+        <h3>Directo</h3>
+        <p>Hablás conmigo, sin intermediarios, de principio a fin.</p>
+      </article>
+
+      <h2 class="c h" id="sobre">Sobre mí</h2>
+
+      <figure class="c photo">
+        <img src="img/imagen.jpeg" alt="Juan Bautista, de traje, parado con una mano en el bolsillo" width="896" height="1344" />
+      </figure>
+      <div class="c about">
+        <p>Soy <b>Juan Bautista</b>, estudiante en Buenos Aires y desarrollador autodidacta. Aprendí HTML, CSS y JavaScript por mi cuenta. Ahora estoy con Python y curso en <b>TUMO</b>.</p>
+        <p>No tengo años de trayectoria formal, pero sí sitios reales, funcionando, hechos para clientes concretos.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>SEO</li><li>Supabase</li><li>Git / GitHub</li></ul>
       </div>
-    </section>
 
-    <!-- CONTACTO -->
-    <section id="contacto">
-      <div class="eyebrow reveal">/contacto</div>
-      <div class="contact-title reveal">Trabajemos en<br />tu página web.</div>
-      <div class="contact-links reveal">
-        <a href="https://wa.me/5491132717042" target="_blank" rel="noopener"
-          >WhatsApp</a
-        >
-        <a
-          href="https://github.com/JuanBautistaMora"
-          target="_blank"
-          rel="noopener"
-          >GitHub</a
-        >
+      <div class="c talk" id="contacto">
+        <h2>¡Hablemos!</h2>
+        <p>Contame qué necesitás y te respondo.</p>
       </div>
-    </section>
+      <div class="c links">
+        <a class="btn" href="https://wa.me/5491132717042" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+        <a class="btn alt" href="https://github.com/JuanBautistaMora" target="_blank" rel="noopener">Ver mi GitHub</a>
+      </div>
 
-    <footer>
-      <span>bauti — buenos aires</span>
-      <span id="year"></span>
-    </footer>
+      <footer class="c foot">
+        <span>Bauti, Buenos Aires</span>
+        <span id="year"></span>
+      </footer>
+    </main>
 
-    <script src="/js/script.js"></script>
+    <script src="js/script.js"></script>
   </body>
 </html>
